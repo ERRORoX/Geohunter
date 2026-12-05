@@ -142,6 +142,7 @@ export function mountPhotoMap(containerId, lat, lon, slot = 'exif') {
     else { photoMapExif = null; photoMarkerExif = null; }
 
     clearMapNotice(el);
+    showMapNotice(el, 'Загружаем карту и отмечаем GPS-координаты…', lat, lon);
     let fallbackApplied = false;
     let markerAdded = false;
     let fallbackTimer = null;
